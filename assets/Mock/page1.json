@@ -1,0 +1,50 @@
+{
+  "page": 1,
+  "lastPage": 3,
+  "questions": [
+    {
+      "id": 1,
+      "title": "Você sente medo da reação do seu companheiro(a) em algumas situações?",
+      "category": "psychological",
+      "answers": [
+        {"title":"Nunca","score":0},
+        {"title":"Raramente","score":1},
+        {"title":"Às vezes","score":3},
+        {"title":"Frequentemente","score":5}
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Seu companheiro(a) costuma controlar onde você vai ou com quem conversa?",
+      "category": "threat",
+      "answers": [
+        {"title":"Nunca","score":0},
+        {"title":"Raramente","score":1},
+        {"title":"Às vezes","score":3},
+        {"title":"Sempre","score":5}
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Você evita determinadas atitudes para não provocar discussões?",
+      "category": "psychological",
+      "answers": [
+        {"title":"Nunca","score":0},
+        {"title":"Raramente","score":1},
+        {"title":"Às vezes","score":3},
+        {"title":"Sempre","score":5}
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Você sente que perdeu parte da sua liberdade dentro do relacionamento?",
+      "category": "vulnerability",
+      "answers": [
+        {"title":"Não","score":0},
+        {"title":"Um pouco","score":2},
+        {"title":"Bastante","score":4},
+        {"title":"Completamente","score":5}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "page": 2,
+  "lastPage": 3,
+  "questions": [
+    {
+      "id": 5,
+      "title": "Você já sofreu empurrões, tapas ou qualquer outro tipo de agressão física?",
+      "category": "physical",
+      "answers": [
+        {"title":"Nunca","score":0},
+        {"title":"Uma vez","score":2},
+        {"title":"Algumas vezes","score":4},
+        {"title":"Frequentemente","score":5}
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Seu companheiro(a) controla seu dinheiro ou impede você de trabalhar?",
+      "category": "financial",
+      "answers": [
+        {"title":"Nunca","score":0},
+        {"title":"Raramente","score":1},
+        {"title":"Às vezes","score":3},
+        {"title":"Sempre","score":5}
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Você costuma ser humilhada, ofendida ou desvalorizada?",
+      "category": "psychological",
+      "answers": [
+        {"title":"Nunca","score":0},
+        {"title":"Raramente","score":1},
+        {"title":"Às vezes","score":3},
+        {"title":"Frequentemente","score":5}
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Você deixou de falar com familiares ou amigos por influência dele(a)?",
+      "category": "social",
+      "answers": [
+        {"title":"Não","score":0},
+        {"title":"Poucas pessoas","score":2},
+        {"title":"A maioria","score":4},
+        {"title":"Sim, completamente","score":5}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "page": 3,
+  "lastPage": 3,
+  "questions": [
+    {
+      "id": 9,
+      "title": "Seu companheiro(a) já fez ameaças contra você ou alguém próximo?",
+      "category": "threat",
+      "answers": [
+        {"title":"Nunca","score":0},
+        {"title":"Uma vez","score":2},
+        {"title":"Algumas vezes","score":4},
+        {"title":"Frequentemente","score":5}
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Você acredita que sua segurança ou de seus filhos está em risco?",
+      "category": "physical",
+      "answers": [
+        {"title":"Não","score":0},
+        {"title":"Tenho dúvidas","score":2},
+        {"title":"Acredito que sim","score":4},
+        {"title":"Tenho certeza","score":5}
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Você possui alguém de confiança para pedir ajuda caso precise?",
+      "category": "social",
+      "answers": [
+        {"title":"Sim, várias pessoas","score":0},
+        {"title":"Algumas pessoas","score":1},
+        {"title":"Apenas uma pessoa","score":3},
+        {"title":"Não tenho ninguém","score":5}
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Você gostaria de receber apoio da rede de proteção quando se sentir preparada?",
+      "category": "vulnerability",
+      "answers": [
+        {"title":"Não neste momento","score":0},
+        {"title":"Talvez futuramente","score":2},
+        {"title":"Sim","score":4},
+        {"title":"Preciso de ajuda urgente","score":5}
+      ]
+    }
+  ]
+}
